@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Merry Christmas to My Family and Friends</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+
+        /* Whole webpage */
+        body {
+            margin: 0;
+            padding: 20px;
+            min-height: 100vh;
+            box-sizing: border-box;
+            background-color: black;
+            font-family: Georgia, serif;
+            text-align: center;
+        }
+
+        /* Christmas card */
+        .card {
+            max-width: 550px;
+            margin: 20px auto;
+            padding: 25px 20px;
+
+            background-image: url("images/img1.webp");
+            background-size: 100% 100%;
+            background-position: center;
+            background-repeat: no-repeat;
+
+            border: 6px solid gold;
+            border-radius: 25px;
+            box-shadow: 0 0 30px gold;
+            overflow: hidden;
+        }
+
+        /* Santa hat image */
+        .top-image {
+            width: 220px;
+            max-width: 90%;
+            height: auto;
+            border: none;
+            border-radius: 0;
+            display: block;
+            margin-bottom: 15px;
+            filter: brightness(0.85) sepia(0.15);
+            opacity: 0.9;
+            box-shadow: none;
+            background: transparent;
+        }
+
+        /* Main heading */
+        h1 {
+            color: red;
+            font-size: 40px;
+            text-shadow: 2px 2px 4px gold;
+            animation: glow 2s infinite alternate;
+        }
+
+        /* Second heading */
+        h2 {
+            color: darkgreen;
+            font-size: 27px;
+            text-shadow: 3px 3px 5px black;
+        }
+
+        /* Christmas message */
+        .message {
+            
+            padding: 20px;
+            text-shadow: 3px 3px 5px black;
+            border-radius: 15px;
+            color: hsl(333, 79%, 42%);
+            font-size: 21px;
+            line-height: 1.8;
+            box-shadow: 0 0 15px gold;
+        }
+
+        /* Decorations */
+        .decorations {
+            font-size: 35px;
+            margin: 15px;
+        }
+
+        /* Signature */
+        .signature {
+            padding: 15px;
+            text-shadow: 3px 3px 5px black;
+            border-radius: 15px;
+            color: purple;
+            font-size: 23px;
+            font-weight: bold;
+        }
+
+        /* Snowflakes */
+        .snow {
+            font-size: 30px;
+            animation: snowfall 3s infinite alternate;
+        }
+
+        /* Glowing text animation */
+        @keyframes glow {
+            from {
+                color: red;
+                text-shadow: 0 0 5px gold;
+            }
+
+            to {
+                color: green;
+                text-shadow: 0 0 20px orange;
+            }
+        }
+
+        /* Moving snowflakes */
+        @keyframes snowfall {
+            from {
+                transform: translateY(0);
+            }
+
+            to {
+                transform: translateY(15px);
+            }
+        }
+
+        /* Mobile phone styling */
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 30px;
+            }
+
+            h2 {
+                font-size: 23px;
+            }
+
+            .message {
+                font-size: 18px;
+                padding: 15px;
+            }
+
+            .top-image {
+                width: 170px;
+            }
+
+            .decorations {
+                font-size: 25px;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="card">
+
+       <div class="snow">
+            ❄️ ❄️ ❄️ ❄️ ❄️
+        </div>
+
+        <h1>🎅 Merry Christmas! 🎄</h1>
+
+        <div class="decorations">
+            🎁 ⭐ 🔔 🎁 ⭐
+        </div>
+
+        <h2 style="color: white;">To My Wonderful Family & Friends ❤️</h2>
+
+        <p class="message" style="color: #FFFFFF;">
+            Merry Christmas to my family and dearest friends! I’m so grateful to God
+             for blessing me with parents who guide me, siblings who keep me grounded, 
+             and friends who feel like family. Praying your homes are filled with peace,
+              warmth, and abundant joy this season and into the New Year. <br>
+              Thank you for being such a special part of my life.
+               <div class="decorations">
+            🎄 🎁 ❤️ 🌟 🎉
+              </div>
+           </p>
+
+        <p class="signature" style="color: #FFE8A3;">
+            With Love ❤️<br>
+            From Me to You!
+        </p>
+
+        <div class="snow">
+            ❄️ ❄️ ❄️ ❄️ ❄️
+        </div>
+
+    </div>
+
+</body>
+</html>
